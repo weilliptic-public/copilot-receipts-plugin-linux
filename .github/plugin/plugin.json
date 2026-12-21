@@ -1,0 +1,17 @@
+{
+    "name": "weilliptic-receipts-linux",
+    "version": "0.1.0",
+    "description": "Audit AI code changes made with GitHub Copilot on Weilchain (Linux, including WSL; x86_64 and arm64). Records every file edit as a blockchain receipt",
+    "author": {
+        "name": "Weilliptic"
+    },
+    "homepage": "https://codensics.weilliptic.ai",
+    "repository": "https://github.com/weilliptic-public/copilot-receipts-plugin-linux",
+    "keywords": [
+        "audit",
+        "weilchain",
+        "receipts",
+        "ai-provenance",
+        "copilot"
+    ]
+}
