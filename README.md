@@ -15,9 +15,11 @@ GitHub Copilot plugin that audits AI-assisted code changes on Weilchain. Automat
 
 ### Install
 
+The plugin is listed in the Weilliptic Copilot marketplace ([`copilot-receipts-plugin`](https://github.com/weilliptic-public/copilot-receipts-plugin)), next to the macOS and Windows ones:
+
 ```bash
-copilot plugin marketplace add weilliptic-public/copilot-receipts-plugin-linux
-copilot plugin install weilliptic-receipts-linux@weilliptic-copilot-linux
+copilot plugin marketplace add weilliptic-public/copilot-receipts-plugin
+copilot plugin install weilliptic-receipts-linux@weilliptic-copilot
 ```
 
 **VS Code:** VS Code's Copilot agent uses the plugins Copilot CLI installed **on the machine where VS Code runs extensions**: with VS Code Remote (WSL, SSH) that is the remote side, so install there. Restart VS Code afterwards; **Ctrl+Shift+P** → *customizations* → **Plugins** lists it.
@@ -27,14 +29,14 @@ The first session in a repository installs the git hooks (`post-commit` and `ref
 ### Update
 
 ```bash
-copilot plugin marketplace update weilliptic-copilot-linux
-copilot plugin update weilliptic-receipts-linux@weilliptic-copilot-linux
+copilot plugin marketplace update weilliptic-copilot
+copilot plugin update weilliptic-receipts-linux@weilliptic-copilot
 ```
 
 ### Remove
 
 ```bash
-copilot plugin uninstall weilliptic-receipts-linux@weilliptic-copilot-linux
+copilot plugin uninstall weilliptic-receipts-linux@weilliptic-copilot
 ```
 
 ## What it does
